@@ -30,12 +30,12 @@ export function Pricing() {
               Monthly
             </button>
             <button
-              onClick={() => setIsAnnual(true)}
-              className={`px-6 py-2 rounded-md text-sm font-medium transition-all duration-200 ${isAnnual ? "bg-[#00A9E0] text-white" : "text-muted-foreground hover:text-foreground"
-                }`}
+              onClick={() => { }}
+              disabled
+              className={`px-6 py-2 rounded-md text-sm font-medium transition-all duration-200 cursor-not-allowed opacity-60 text-muted-foreground`}
             >
               Annual
-              <span className="ml-2 text-xs text-[#6CC24A]">Save 20%</span>
+              <span className="ml-2 text-xs text-muted-foreground bg-muted px-1.5 py-0.5 rounded">Coming Soon</span>
             </button>
           </div>
         </div>

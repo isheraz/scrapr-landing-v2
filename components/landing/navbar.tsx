@@ -51,7 +51,7 @@ export function Navbar() {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-8">
-            {isHomePage ? (
+            {isHomePage && (
               <>
                 {(siteConfig.navigation.main as any[])
                   .filter((link) => link.type === "scroll")
@@ -65,14 +65,8 @@ export function Navbar() {
                     </button>
                   ))}
               </>
-            ) : (
-              <Link
-                href="/"
-                className="text-sm font-medium text-foreground hover:text-[#00A9E0] transition-colors duration-200"
-              >
-                Home
-              </Link>
             )}
+
             {(siteConfig.navigation.main as any[])
               .filter((link) => link.type === "link")
               .map((link) => (
@@ -88,7 +82,7 @@ export function Navbar() {
 
           {/* Desktop CTA + Theme Toggle */}
           <div className="hidden md:flex items-center gap-4">
-            <ThemeToggle />
+            {/* <ThemeToggle /> */}
             <Link
               href={siteConfig.cta.login.href}
               className="text-sm font-medium text-[#00A9E0] hover:underline transition-all duration-200"

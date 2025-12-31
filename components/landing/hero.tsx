@@ -55,6 +55,7 @@ export function Hero() {
               <Button
                 size="lg"
                 className="bg-[#6CC24A] hover:bg-[#5DB23B] text-white font-semibold text-base h-12 px-8 transition-all duration-200 hover:scale-105 hover:shadow-lg"
+                onClick={() => window.location.href = siteConfig.cta.startTrial.href}
               >
                 {siteConfig.cta.startTrial.text}
               </Button>

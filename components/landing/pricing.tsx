@@ -73,7 +73,8 @@ export function Pricing() {
                     )}
                   </>
                 ) : (
-                  <div className="text-4xl font-bold text-foreground">Custom</div>
+                  <div className="text-4xl font-bold text-foreground">{plan.monthlyPrice === 0 ? (<>$0   <span className="text-sm text-muted-foreground font-normal">/one time</span>
+                  </>) : "Custom"}</div>
                 )}
               </div>
 

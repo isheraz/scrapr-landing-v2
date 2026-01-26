@@ -224,13 +224,13 @@ export const siteConfig = {
       {
         id: "starter",
         name: "Starter",
-        monthlyPrice: 49,
-        annualPrice: 470, // 49 * 12 * 0.8
+        monthlyPrice: 49.90,
+        annualPrice: 479.00, // 49.90 * 12 * 0.8
         description: "Perfect for individuals and small teams",
         features: [
           "1,000 credits per month",
           "All Free Trial features",
-          "CSV & Excel export",
+          "CSV, Excel, JSON & PDF export",
           "Advanced search filters",
           "Priority email support",
           "Job history retention",
@@ -252,8 +252,6 @@ export const siteConfig = {
         features: [
           "5,000 credits per month",
           "All Starter features",
-          "JSON & PDF export",
-          "Unlimited project folders",
           "Premium 1-on-1 support",
           "Early access to new features",
         ],

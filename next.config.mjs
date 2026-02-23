@@ -6,6 +6,15 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  async redirects() {
+    return [
+      {
+        source: '/:path*',
+        destination: 'https://app.scrapr.io/:path*',
+        permanent: true,
+      },
+    ]
+  },
 }
 
 export default nextConfig
